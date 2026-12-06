@@ -25,6 +25,15 @@
     @if (logged()) {
       <!-- search menu -->
       <button type="button" mat-button routerLink="/search">Search</button>
+      <!-- facet menu -->
+      <button
+        type="button"
+        mat-button
+        routerLink="/facets/graph"
+        matTooltip="Overview of the defined items and parts"
+      >
+        Facets
+      </button>
       <!-- graph menu -->
       <button type="button" mat-button routerLink="/graph">Graph</button>
       <!-- stats menu -->

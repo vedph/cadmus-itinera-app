@@ -102,20 +102,24 @@
     "@myrmidon/cadmus-part-itinera-cod-loci": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-itinera-cod-loci",
-      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-cod-loci/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-cod-loci",
       "prefix": "cadmus",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-itinera-cod-loci/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-itinera-cod-loci/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/myrmidon/cadmus-part-itinera-cod-loci/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-itinera-cod-loci"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",
@@ -130,20 +134,24 @@
     "@myrmidon/cadmus-part-itinera-cod-poem-ranges": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-itinera-cod-poem-ranges",
-      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-cod-poem-ranges/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-cod-poem-ranges",
       "prefix": "cadmus",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-itinera-cod-poem-ranges/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-itinera-cod-poem-ranges/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/myrmidon/cadmus-part-itinera-cod-poem-ranges/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-itinera-cod-poem-ranges"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",
@@ -158,20 +166,24 @@
     "@myrmidon/cadmus-part-itinera-letter-info": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-itinera-letter-info",
-      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-letter-info/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-letter-info",
       "prefix": "cadmus",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-itinera-letter-info/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-itinera-letter-info/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/myrmidon/cadmus-part-itinera-letter-info/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-itinera-letter-info"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",
@@ -186,20 +198,24 @@
     "@myrmidon/cadmus-part-itinera-literary-work-info": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-itinera-literary-work-info",
-      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-literary-work-info/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-literary-work-info",
       "prefix": "cadmus",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-itinera-literary-work-info/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-itinera-literary-work-info/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/myrmidon/cadmus-part-itinera-literary-work-info/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-itinera-literary-work-info"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",
@@ -214,20 +230,24 @@
     "@myrmidon/cadmus-part-itinera-person-info": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-itinera-person-info",
-      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-person-info/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-person-info",
       "prefix": "cadmus",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-itinera-person-info/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-itinera-person-info/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/myrmidon/cadmus-part-itinera-person-info/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-itinera-person-info"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",
@@ -242,20 +262,24 @@
     "@myrmidon/cadmus-part-itinera-person-works": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-itinera-person-works",
-      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-person-works/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-person-works",
       "prefix": "cadmus",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-itinera-person-works/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-itinera-person-works/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/myrmidon/cadmus-part-itinera-person-works/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-itinera-person-works"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",
@@ -270,20 +294,24 @@
     "@myrmidon/cadmus-part-itinera-referenced-texts": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-itinera-referenced-texts",
-      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-referenced-texts/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-referenced-texts",
       "prefix": "cadmus",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-itinera-referenced-texts/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-itinera-referenced-texts/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/myrmidon/cadmus-part-itinera-referenced-texts/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-itinera-referenced-texts"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",
@@ -298,20 +326,24 @@
     "@myrmidon/cadmus-part-itinera-related-persons": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-itinera-related-persons",
-      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-related-persons/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-related-persons",
       "prefix": "cadmus",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-itinera-related-persons/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-itinera-related-persons/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/myrmidon/cadmus-part-itinera-related-persons/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-itinera-related-persons"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",
@@ -326,20 +358,24 @@
     "@myrmidon/cadmus-part-itinera-witnesses": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-itinera-witnesses",
-      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-witnesses/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-witnesses",
       "prefix": "cadmus",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-itinera-witnesses/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-itinera-witnesses/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/myrmidon/cadmus-part-itinera-witnesses/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-itinera-witnesses"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",
@@ -354,20 +390,24 @@
     "@myrmidon/cadmus-part-itinera-pg": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-itinera-pg",
-      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-pg/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-itinera-pg",
       "prefix": "cadmus",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-itinera-pg/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-itinera-pg/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/myrmidon/cadmus-part-itinera-pg/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-itinera-pg"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",

@@ -1,6 +1,9 @@
 {
   "name": "@myrmidon/cadmus-part-itinera-pg",
   "version": "8.0.2",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "description": "Cadmus Itinera - part editors pages.",
   "keywords": [
     "Cadmus"
@@ -28,9 +31,6 @@
     "@myrmidon/cadmus-part-itinera-referenced-texts": "^8.0.2",
     "@myrmidon/cadmus-part-itinera-related-persons": "^8.0.2",
     "@myrmidon/cadmus-part-itinera-witnesses": "^8.0.2"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   },
   "sideEffects": false
 }

@@ -66,6 +66,14 @@ export const routes: Routes = [
       ),
     canActivate: [jwtGuard],
   },
+  {
+    path: 'items/:id/history',
+    loadComponent: () =>
+      import('@myrmidon/cadmus-ui-history').then(
+        (module) => module.ItemHistoryPageComponent,
+      ),
+    canActivate: [jwtGuard],
+  },
   // cadmus - thesauri
   {
     path: 'thesauri/:id',
@@ -96,8 +104,11 @@ export const routes: Routes = [
   {
     path: 'items/:iid/general',
     loadChildren: () =>
-      import('@myrmidon/cadmus-part-general-pg').then(
-        (module) => module.CADMUS_PART_GENERAL_PG_ROUTES,
+      Promise.all([
+        import('@myrmidon/cadmus-part-general-pg'),
+        import('@myrmidon/cadmus-ui-history'),
+      ]).then(([module, history]) =>
+        history.withHistoryRoutes(module.CADMUS_PART_GENERAL_PG_ROUTES),
       ),
     canActivate: [jwtGuard],
   },
@@ -105,8 +116,11 @@ export const routes: Routes = [
   {
     path: 'items/:iid/itinera',
     loadChildren: () =>
-      import('@myrmidon/cadmus-part-itinera-pg').then(
-        (module) => module.CADMUS_PART_ITINERA_PG_ROUTES,
+      Promise.all([
+        import('@myrmidon/cadmus-part-itinera-pg'),
+        import('@myrmidon/cadmus-ui-history'),
+      ]).then(([module, history]) =>
+        history.withHistoryRoutes(module.CADMUS_PART_ITINERA_PG_ROUTES),
       ),
     canActivate: [jwtGuard],
   },
@@ -114,8 +128,11 @@ export const routes: Routes = [
   {
     path: 'items/:iid/codicology',
     loadChildren: () =>
-      import('@myrmidon/cadmus-part-codicology-pg').then(
-        (module) => module.CADMUS_PART_CODICOLOGY_PG_ROUTES,
+      Promise.all([
+        import('@myrmidon/cadmus-part-codicology-pg'),
+        import('@myrmidon/cadmus-ui-history'),
+      ]).then(([module, history]) =>
+        history.withHistoryRoutes(module.CADMUS_PART_CODICOLOGY_PG_ROUTES),
       ),
     canActivate: [jwtGuard],
   },
@@ -123,8 +140,11 @@ export const routes: Routes = [
   {
     path: 'items/:iid/geography',
     loadChildren: () =>
-      import('@myrmidon/cadmus-part-geo-pg').then(
-        (module) => module.CADMUS_PART_GEO_PG_ROUTES,
+      Promise.all([
+        import('@myrmidon/cadmus-part-geo-pg'),
+        import('@myrmidon/cadmus-ui-history'),
+      ]).then(([module, history]) =>
+        history.withHistoryRoutes(module.CADMUS_PART_GEO_PG_ROUTES),
       ),
     canActivate: [jwtGuard],
   },
@@ -178,6 +198,15 @@ export const routes: Routes = [
         (module) => module.CADMUS_PROFILE_EDIT_ROUTES,
       ),
     canActivate: [jwtAdminGuard],
+  },
+  // cadmus - profile view
+  {
+    path: 'facets/graph',
+    loadComponent: () =>
+      import('./facet-graph-page/facet-graph-page.component').then(
+        (module) => module.FacetGraphPageComponent,
+      ),
+    canActivate: [jwtGuard],
   },
   // fallback
   { path: '', redirectTo: 'home', pathMatch: 'full' },

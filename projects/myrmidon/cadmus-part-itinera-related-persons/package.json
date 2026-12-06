@@ -1,6 +1,9 @@
 {
   "name": "@myrmidon/cadmus-part-itinera-related-persons",
   "version": "8.0.2",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "description": "Cadmus Itinera - RelatedPersonsPart.",
   "keywords": [
     "Cadmus"
@@ -19,18 +22,15 @@
     "@angular/forms": "^22.2.1",
     "@angular/material": "^22.2.1",
     "@angular/router": "^22.2.1",
-    "@myrmidon/cadmus-api": "^20.0.0",
-    "@myrmidon/cadmus-core": "^20.0.0",
-    "@myrmidon/cadmus-refs-asserted-ids": "^11.0.6",
-    "@myrmidon/cadmus-state": "^20.0.0",
-    "@myrmidon/cadmus-ui": "^20.0.1",
+    "@myrmidon/cadmus-api": "^20.1.0",
+    "@myrmidon/cadmus-core": "^20.1.0",
+    "@myrmidon/cadmus-refs-asserted-ids": "^11.1.1",
+    "@myrmidon/cadmus-state": "^20.0.2",
+    "@myrmidon/cadmus-ui": "^20.2.1",
     "@myrmidon/cadmus-ui-pg": "^16.1.2",
     "@myrmidon/ngx-mat-tools": "^3.0.1",
     "@myrmidon/ngx-tools": "^3.0.2",
     "rxjs": "~7.8.2"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   },
   "sideEffects": false
 }
